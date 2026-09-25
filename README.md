@@ -102,11 +102,6 @@
 
 </div>
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=v44heat&theme=radical&no-frame=true&row=1&column=7&margin-w=8" />
-
-</div>
 
 ---
 
